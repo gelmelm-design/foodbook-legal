@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodBook — Документы</title>
+    <style>
+        body { font-family: sans-serif; max-width: 720px; margin: 20px auto; padding: 0 16px; line-height: 1.5; background: #fff9f3; color: #292522; }
+        .card { background: #fff; border: 1px solid #f0e6dc; border-radius: 10px; padding: 20px; }
+        .nav { display: flex; gap: 8px; margin-bottom: 20px; }
+        button { padding: 8px 14px; border: 1px solid #d1d5db; border-radius: 6px; background: #fff; cursor: pointer; font-weight: 600; }
+        button.on { background: #ff7838; color: #fff; border-color: #ff7838; }
+        .hide { display: none; }
+        a { color: #ff7838; word-break: break-all; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <div class="nav">
+        <button class="on" onclick="openTab('p', this)">Политика конфиденциальности</button>
+        <button onclick="openTab('t', this)">Пользовательское соглашение</button>
+    </div>
+
+    <div id="p">
+        <h1>Политика конфиденциальности «FoodBook»</h1>
+        <p><strong>Дата:</strong> 17.12.2026</p>
+        <p>Настоящий документ описывает порядок работы с данными пользователей мобильной кулинарной книги «FoodBook».</p>
+
+        <h2>1. Оператор данных</h2>
+        <ul>
+            <li><strong>Разработчик:</strong> Гельмель Максим Алексеевич (самозанятый)</li>
+            <li><strong>ИНН:</strong> 223601432016</li>
+            <li><strong>Почта:</strong> gelmel_m@bk.ru</li>
+        </ul>
+
+        <h2>2. Обрабатываемые сведения</h2>
+        <p>Приложение работает без регистрации. Все созданные и сохранённые пользователем рецепты хранятся локально в памяти устройства и не передаются на серверы разработчика. Для показа рекламы встроен модуль РСЯ, который автоматически получает технические параметры:</p>
+        <ul>
+            <li>рекламный ID устройства (GAID / OAID) и IP-адрес;</li>
+            <li>модель смартфона, версию ОС, язык и часовой пояс;</li>
+            <li>данные о показах и кликах по баннерам;</li>
+            <li>примерную геолокацию по сети или IP.</li>
+        </ul>
+
+        <h2>3. Зачем нужны эти данные</h2>
+        <ul>
+            <li>показ рекламных блоков для бесплатной работы приложения;</li>
+            <li>подбор подходящих объявлений и защита от сбоев;</li>
+            <li>сбор обезличенной статистики показов.</li>
+        </ul>
+
+        <h2>4. Передача партнёрам</h2>
+        <p>Рекламу обеспечивает ООО «Яндекс» (РСЯ). Обработка технических данных идёт по правилам Яндекса:</p>
+        <ul>
+            <li>Политика Яндекса: <a href="https://yandex.ru/legal/confidential/" target="_blank">https://yandex.ru/legal/confidential/</a></li>
+            <li>Правила РСЯ: <a href="https://yandex.ru/legal/partner/" target="_blank">https://yandex.ru/legal/partner/</a></li>
+        </ul>
+        <p>Иным лицам сведения не передаются, кроме случаев по закону РФ.</p>
+
+        <h2>5. Управление данными</h2>
+        <ul>
+            <li><strong>Сброс ID на Android:</strong> Настройки → Google → Реклама → «Сбросить рекламный идентификатор».</li>
+            <li><strong>Отключение персонализации:</strong> <a href="https://yandex.ru/tune/adv" target="_blank">https://yandex.ru/tune/adv</a></li>
+        </ul>
+        <p>Чтобы полностью остановить сбор данных, достаточно удалить приложение.</p>
+
+        <h2>6. Контакты и обновления</h2>
+        <p>Актуальный текст всегда размещён здесь: <a href="https://github.io" target="_blank">https://github.io</a>.</p>
+        <p>Вопросы принимаются на почту: gelmel_m@bk.ru.</p>
+    </div>
+
+    <div id="t" class="hide">
+        <h1>Пользовательское соглашение «FoodBook»</h1>
+        <p><strong>Дата:</strong> 17.12.2026</p>
+        <p>Соглашение регулирует использование приложения «FoodBook», правообладателем которого является Гельмель Максим Алексеевич.</p>
+
+        <h2>1. Общие правила</h2>
+        <p>1.1. Запуск приложения означает полное согласие пользователя с условиями документа.</p>
+        <p>1.2. При несогласии с правилами пользователь обязан удалить приложение.</p>
+
+        <h2>2. Условия использования</h2>
+        <p>2.1. Приложение предоставляется бесплатно для личного ведения и просмотра кулинарных рецептов.</p>
+        <p>2.2. Программа работает по принципу «как есть» (as is).</p>
+
+        <h2>3. Права на материалы</h2>
+        <p>3.1. Код, интерфейс, графика и логотип принадлежат правообладателю или используются законно.</p>
+        <p>3.2. Запрещено взламывать код и извлекать встроенные файлы для распространения.</p>
+
+        <h2>4. Реклама и ответственность</h2>
+        <p>4.1. В интерфейсе отображается реклама через РСЯ. Правообладатель не отвечает за содержание сторонних объявлений.</p>
+        <p>4.2. Правообладатель вправе обновлять функции и стартовый набор рецептов без предварительного уведомления.</p>
+
+        <h2>5. Реквизиты</h2>
+        <p>Гельмель Максим Алексеевич (самозанятый, ИНН 223601432016), почта: gelmel_m@bk.ru. Адрес документа: <a href="https://github.io" target="_blank">https://github.io</a>.</p>
+    </div>
+</div>
+
+<script>
+function openTab(id, btn) {
+    document.getElementById('p').classList.add('hide');
+    document.getElementById('t').classList.add('hide');
+    document.getElementById(id).classList.remove('hide');
+    document.querySelectorAll('button').forEach(b => b.classList.remove('on'));
+    btn.classList.add('on');
+}
+</script>
+</body>
+</html>
